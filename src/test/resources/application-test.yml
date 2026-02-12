@@ -1,0 +1,8 @@
+spring:
+  kafka:
+    consumer:
+      topic: test-pricing-topic
+      group-id: test-group
+      auto-offset-reset: earliest
+  datasource:
+    driver-class-name: org.testcontainers.jdbc.ContainerDatabaseDriver

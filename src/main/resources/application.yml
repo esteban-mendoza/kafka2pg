@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: kafka-to-postgres
+  datasource:
+    driver-class-name: org.postgresql.Driver
+  kafka:
+    consumer:
+      topic: demo-topic
+      group-id: ${spring.application.name}
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      auto-offset-reset: earliest
+
+logging:
+  level:
+    org.springframework.kafka: DEBUG
+    com.example: DEBUG
